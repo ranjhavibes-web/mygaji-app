@@ -134,3 +134,74 @@
 - App must work seamlessly offline with automatic cloud sync
 - Professional UI must feel like first-party iOS app (follow Apple HIG)
 - All animations should be smooth (250-300ms transitions)
+
+
+## Phase 6: Advanced Features (New Requests)
+
+### Edit Work Entry Modal
+- [x] Create edit modal component for existing work entries
+- [x] Allow editing date, time (start/end), hourly rate
+- [x] Add delete entry functionality
+- [x] Implement confirmation dialog for deletions
+- [x] Update calculations when entry is modified
+
+### Enhanced Time Entry Screen (Urdu Request)
+- [x] Simplify time entry UI for easier interaction
+- [x] Change from 24-hour to 12-hour AM/PM format
+- [x] Add AM/PM toggle button
+- [x] Add more vibrant colors to the interface
+- [x] Add smooth animations to all interactions
+- [x] Improve visual feedback for user actions
+
+### Onboarding Tutorial
+- [x] Create 3-4 slide onboarding screen
+- [x] Explain how to add work entries
+- [x] Explain how to view salary reports
+- [x] Explain how to access settings
+- [x] Add skip and next buttons
+- [x] Show onboarding only on first app launch
+
+### Dark/Light Mode
+- [x] Create theme switcher in settings
+- [x] Implement dark mode colors
+- [x] Persist theme preference to AsyncStorage
+- [ ] Apply theme to all screens
+- [x] Add smooth transitions between themes
+- [x] Update all colors for dark mode readability
+
+### Push Notifications (Enhanced)
+- [x] Integrate Expo Notifications properly
+- [x] Request notification permissions on app start
+- [x] Implement daily reminder scheduling
+- [x] Add customizable reminder time in settings
+- [x] Test notification delivery
+
+### Data Export
+- [ ] Add Google Drive integration
+- [ ] Add Dropbox integration
+- [x] Export work entries as CSV/JSON
+- [x] Export pay slips as PDF
+- [ ] Add cloud sync status indicator
+
+### Currency Converter
+- [x] Add home country currency selection
+- [x] Integrate currency conversion API
+- [x] Display salary in home currency
+- [x] Show conversion rate on salary screen
+- [x] Cache conversion rates locally
+
+### News Tab
+- [x] Create news tab in bottom navigation
+- [x] Fetch Malaysian labor law updates
+- [x] Display news articles with dates
+- [x] Add links to official sources
+- [x] Implement news caching
+- [x] Add refresh functionality
+
+### Testing
+- [x] Write unit tests for advanced features (32 tests)
+- [x] Test time conversion (12-hour to 24-hour)
+- [x] Test currency conversion
+- [x] Test work hours calculation
+- [x] Test theme mode management
+- [x] Test earnings calculation
