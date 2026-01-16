@@ -36,13 +36,6 @@ export default function TabLayout() {
         }}
       />
       <Tabs.Screen
-        name="time-entry-enhanced"
-        options={{
-          title: "Time Entry",
-          tabBarIcon: ({ color }) => <IconSymbol size={28} name="paperplane.fill" color={color} />,
-        }}
-      />
-      <Tabs.Screen
         name="attendance"
         options={{
           title: "Attendance",
@@ -56,7 +49,6 @@ export default function TabLayout() {
           tabBarIcon: ({ color }) => <IconSymbol size={28} name="chevron.right" color={color} />,
         }}
       />
-
       <Tabs.Screen
         name="news"
         options={{
